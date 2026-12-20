@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Meet Diego Formiga, an international business and logistics professional, entrepreneur, and lifelong learner based in Florida.">
+<title>Diego Formiga | International Business &amp; Logistics</title>
+<style>
+:root{--ink:#142d35;--muted:#50666c;--paper:#f7f8f4;--white:#fff;--accent:#137d72;--line:#d6e0da;--warm:#ddae76;--navy:#102d35}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit}a:focus-visible{outline:3px solid var(--warm);outline-offset:5px}h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.13}h2{font-size:clamp(2rem,4vw,3.2rem);letter-spacing:-.045em;margin-bottom:24px}h3{font-size:1.25rem;letter-spacing:-.02em}p{color:var(--muted)}.wrap{max-width:1120px;width:calc(100% - 72px);margin:auto}.skip{position:absolute;left:-999px;top:10px;background:white;color:var(--ink);padding:12px;z-index:100}.skip:focus{left:10px}
+header{border-bottom:1px solid var(--line);background:var(--paper)}nav{min-height:74px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:12px;font-size:1.03rem;font-weight:750;text-decoration:none;white-space:nowrap}.monogram{background:var(--ink);color:white;width:43px;height:43px;border-radius:50%;display:grid;place-items:center;font-weight:700;letter-spacing:-.07em}.navlinks{display:flex;align-items:center;gap:28px;list-style:none;padding:0;margin:0}.navlinks a{text-decoration:none;color:var(--muted);font-size:.91rem;font-weight:600}.navlinks a:hover{color:var(--accent)}
+.hero{padding:96px 0 76px}.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:48px;align-items:center}.eyebrow{font-size:.76rem;font-weight:750;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}.hero h1{font-size:clamp(3.5rem,7vw,6.1rem);font-weight:790;letter-spacing:-.075em;margin:0 0 19px}.hero h1 span{display:block;color:var(--accent)}.lead{font-size:1.22rem;max-width:605px;margin:0 0 13px;color:var(--ink);font-weight:570}.hero-description{max-width:530px;font-size:1.05rem;margin-bottom:29px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:13px;min-height:48px;padding:10px 21px;background:var(--ink);color:white;text-decoration:none;border-radius:5px;font-weight:650;transition:background .2s,transform .2s}.btn:hover{background:var(--accent);transform:translateY(-2px)}.btn span{font-size:1.25rem}
+.visual{min-height:400px;border-radius:7px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 65% 35%,#1b625d 0%,#153b42 50%,#0e2931 100%);color:white;display:flex;flex-direction:column;justify-content:space-between;padding:29px}.visual:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#bee7d40f 1px,transparent 1px),linear-gradient(90deg,#bee7d40f 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(125deg,black,transparent)}.visual-tag{position:relative;align-self:flex-start;color:#cee9e3;font-size:.73rem;font-weight:650;letter-spacing:.13em;text-transform:uppercase}.globe{position:absolute;width:255px;height:255px;border:1px solid #9dd6cb65;border-radius:50%;left:50%;top:48%;transform:translate(-50%,-50%) rotate(-22deg);box-shadow:0 0 50px #3ebfac28,inset 0 0 35px #6abbaa16}.globe:before,.globe:after{content:"";position:absolute;inset:0;border:1px solid #9dd6cb65;border-radius:50%}.globe:before{transform:scaleX(.44)}.globe:after{transform:scaleY(.46)}.orbit{position:absolute;inset:-22px -41px;border:1px dashed #ade2d2aa;border-radius:50%;transform:rotate(-22deg) scaleY(.39)}.equator{position:absolute;width:100%;height:1px;background:#9dd6cb65;top:50%}.node{position:absolute;width:12px;height:12px;border-radius:50%;background:#ffd49e;box-shadow:0 0 0 5px #ffd49e33,0 0 24px #ffd49e;z-index:2}.n1{left:20%;top:29%}.n2{right:17%;top:43%}.n3{left:38%;bottom:16%}.visual-bottom{position:relative;border-top:1px solid #a3c3ba55;padding-top:16px;display:flex;align-items:flex-end;justify-content:space-between;gap:14px}.visual-bottom strong{font-size:1.25rem;line-height:1.3;max-width:210px}.visual-bottom small{color:#c6e6dd;white-space:nowrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:82px}.stat{padding:28px 32px}.stat:first-child{padding-left:0}.stat+.stat{border-left:1px solid var(--line)}.stat b{display:block;font-size:2.25rem;letter-spacing:-.05em;color:var(--accent);line-height:1.25}.stat span{color:var(--muted);font-size:.94rem}
+.section{padding:72px 0;scroll-margin-top:10px}.about{padding-top:0}.section-head{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}.section-head p{font-size:1.075rem;margin-bottom:17px}.section-head p:last-child{margin-bottom:0}.section-head .heading p{font-size:.76rem}.experience{background:#eef2ed;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.card{background:var(--white);border:1px solid var(--line);border-radius:7px;padding:26px;min-height:272px;display:flex;flex-direction:column}.card .when{font-size:.79rem;font-weight:730;color:var(--accent);margin-bottom:16px}.card h3{margin-bottom:7px}.card .org{font-weight:650;font-size:.95rem;color:var(--ink);margin-bottom:14px}.card p:last-child{font-size:.94rem;margin-bottom:0}.education-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin-top:28px}.edu-list{list-style:none;padding:0;margin:0}.edu-list li{border-top:1px solid var(--line);padding:20px 0}.edu-list h3{margin:0 0 6px}.edu-list p{margin:0}.skills{display:flex;flex-wrap:wrap;gap:9px;align-content:flex-start;margin-top:18px}.skills span{display:block;background:transparent;border:1px solid var(--line);border-radius:4px;padding:9px 13px;color:var(--muted);font-weight:600;font-size:.86rem}.values{background:var(--navy);color:#fff}.values h2{max-width:680px}.values p{color:#d3e0dd}.values .eyebrow{color:#9dd8ce}.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:32px}.value{border-top:1px solid #53716f;padding-top:22px}.value h3{color:#f4d39e;margin-bottom:10px}.value p{margin:0;font-size:.96rem}.foot{padding:31px 0}.foot .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px}.foot p{margin:0;font-size:.86rem}.foot a{text-decoration:none;color:var(--accent);font-size:.86rem;font-weight:650}.foot a:hover{text-decoration:underline}
+@media(max-width:800px){.wrap{width:calc(100% - 40px)}.hero{padding:60px 0 48px}.hero-grid,.section-head{grid-template-columns:1fr;gap:30px}.hero h1{font-size:clamp(3.6rem,12vw,5.5rem)}.visual{min-height:350px}.section{padding:55px 0}.about{padding-top:0}.stats{margin-bottom:55px}.stat{padding:20px 15px}.stat b{font-size:1.8rem}.stat span{font-size:.83rem}.timeline,.values-grid{grid-template-columns:1fr;gap:16px}.card{min-height:0}.education-grid{grid-template-columns:1fr;gap:20px}.navlinks{gap:13px;font-size:.8rem}.navlinks a{font-size:.8rem}}
+@media(max-width:500px){nav{align-items:flex-start;flex-direction:column;padding:14px 0;gap:10px}.navlinks{width:100%;justify-content:space-between;gap:5px}.hero{padding-top:45px}.hero h1{font-size:3.65rem}.stats{grid-template-columns:1fr}.stat{padding:14px 0}.stat+.stat{border-left:0;border-top:1px solid var(--line)}.stat b{display:inline-block;min-width:110px}.visual{min-height:330px;padding:21px}.globe{width:210px;height:210px}.foot .wrap{align-items:flex-start;flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap" aria-label="Main navigation">
+<a class="brand" href="#top"><span class="monogram" aria-hidden="true">DF</span>Diego Formiga</a>
+<ul class="navlinks">
+<li><a href="#about">About</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#vision">Vision</a></li>
+</ul>
+</nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-heading">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">International business &amp; global logistics</p>
+<h1 id="hero-heading">Diego<span>Formiga.</span></h1>
+<p class="lead">Connecting markets, building relationships, creating opportunities.</p>
+<p class="hero-description">I'm a Brazilian logistics professional, entrepreneur, and MBA student based in Florida, passionate about helping businesses grow beyond borders.</p>
+<a class="btn" href="#about">Get to know me <span aria-hidden="true">↓</span></a>
+</div>
+<div class="visual" role="img" aria-label="Abstract globe representing the connections between international markets">
+<span class="visual-tag">From Brazil to the world</span>
+<div class="globe" aria-hidden="true"><div class="equator"></div><div class="orbit"></div><div class="node n1"></div><div class="node n2"></div><div class="node n3"></div></div>
+<div class="visual-bottom"><strong>Global perspective.<br>Local impact.</strong><small>Florida, USA</small></div>
+</div>
+</div>
+</section>
+<div class="wrap stats" aria-label="Professional highlights">
+<div class="stat"><b>10+</b><span>Years in international trade</span></div>
+<div class="stat"><b>60+</b><span>Countries reached through business development</span></div>
+<div class="stat"><b>3</b><span>Languages: Portuguese, English &amp; Spanish</span></div>
+</div>
+<section class="section about wrap" id="about" aria-labelledby="about-heading">
+<div class="section-head">
+<div class="heading"><p class="eyebrow">About me</p><h2 id="about-heading">Curiosity. Drive.<br>Purpose.</h2></div>
+<div><p>I was born in Brazil and built my professional journey in international trade, freight forwarding, and business development. Working across different markets and cultures has taught me that successful business begins with understanding people.</p><p>Today, I live in Florida, where I continue to pursue my MBA and develop my entrepreneurial skills. As a business owner, I value quality, accountability, and building long-term relationships with customers.</p><p>Outside of work and school, I enjoy traveling, spending time with my family, and riding sport motorcycles on the racetrack. Each of these experiences reminds me that growth comes from discipline, continuous learning, and the willingness to challenge myself.</p></div>
+</div>
+</section>
+<section class="section experience" id="experience" aria-labelledby="experience-heading">
+<div class="wrap">
+<p class="eyebrow">Professional journey</p><h2 id="experience-heading">Experience that shaped me.</h2>
+<div class="timeline">
+<article class="card"><p class="when">2014 – 2022</p><h3>International Logistics</h3><p class="org">DC Logistics Brasil</p><p>Developed experience in air and ocean freight, import and export operations, and trade lane development, working with partners across international markets.</p></article>
+<article class="card"><p class="when">2022 – 2024</p><h3>Trade Lane Development Manager</h3><p class="org">TEX Shipping</p><p>Built an international sales department from the ground up, developed a global partner network, and created new business opportunities across dozens of countries.</p></article>
+<article class="card"><p class="when">Entrepreneurship</p><h3>Business Owner</h3><p class="org">Blue Shine Home &amp; Pools</p><p>Apply my experience in management, teamwork, customer service, and business development to a residential cleaning and pool maintenance business in South Florida.</p></article>
+</div></div>
+</section>
+<section class="section wrap" id="education" aria-labelledby="education-heading">
+<p class="eyebrow">Education &amp; skills</p><h2 id="education-heading">Always learning.</h2>
+<div class="education-grid">
+<div><h3>Academic journey</h3><ul class="edu-list">
+<li><h3>MBA in Business Administration</h3><p>Oikos University · In progress</p></li>
+<li><h3>Postgraduate Studies in Business Management</h3><p>Business Behavior Institute of Chicago</p></li>
+<li><h3>Bachelor's Degree in Foreign Trade</h3><p>Universidade do Vale do Itajaí (UNIVALI), Brazil</p></li>
+</ul></div>
+<div><h3>Core strengths</h3><p>I combine strategic thinking with practical experience and a people-first approach.</p>
+<div class="skills"><span>Freight forwarding</span><span>International trade</span><span>Business development</span><span>Negotiation</span><span>Team leadership</span><span>Strategic partnerships</span><span>Cross-cultural communication</span><span>Customer relations</span></div></div>
+</div>
+</section>
+<section class="section values" id="vision" aria-labelledby="vision-heading">
+<div class="wrap"><p class="eyebrow">My vision</p><h2 id="vision-heading">Building a business without borders.</h2><p>My long-term goal is to establish a logistics company in the United States that helps businesses expand globally through reliable, innovative, and personalized solutions.</p>
+<div class="values-grid">
+<article class="value"><h3>Integrity</h3><p>Do the right thing, honor commitments, and earn trust through transparent actions.</p></article>
+<article class="value"><h3>Leadership</h3><p>Empower people, take responsibility, and create a culture of collaboration and growth.</p></article>
+<article class="value"><h3>Growth</h3><p>Embrace new challenges, keep learning, and turn ideas into meaningful results.</p></article>
+</div></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><p>© 2026 Diego Formiga. Personal website created with AI.</p><a href="#top">Back to top ↑</a></div></footer>
+</body>
+</html>
